@@ -3,8 +3,6 @@
 
 <h2>Os minijogos esquecidos de Hinamizawa</h2>
 <p>As versões originais dos quatro primeiros arcos de <i>Higurashi no Naku Koro ni</i>, lançadas pela 07th Expansion na Comiket entre 2002 e 2004, traziam minijogos bônus como Renapan, Sphie Bomber, Devi-Devi-Devils e Osanpo☆Rika-chan. Eles foram cortados da versão em inglês de 2009, por problemas técnicos e por usarem personagens de outras empresas sem licença, e desde o relançamento <i>Hou</i> (2014) não aparecem em nenhuma edição oficial. Este projeto traz esses jogos esquecidos para o português.</p>
-
-<p>O patch inclui a Digest Edition (modo história).</p>
 <br/>
 
 <h2>Créditos</h2>

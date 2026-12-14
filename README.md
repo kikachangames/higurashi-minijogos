@@ -7,7 +7,7 @@
 
 <h2>Créditos</h2>
 
-<p>Esta tradução se baseia no <a href="https://github.com/bTuberBilly/higurashi-minigames-dx">Higurashi Minigames DX (2026)</a>, de <b>Billy</b>, que, por sua vez, é uma atualização do <a href="https://sonozakifutagotachi.blogspot.com/2011/04/minigame-patch-release.html">patch em inglês</a>(2011) do grupo <b>Sonozaki Futago-tachi</b>, o primeiro a trazer esses minijogos para o Ocidente.</p>
+<p>Esta tradução se baseia no <a href="https://github.com/bTuberBilly/higurashi-minigames-dx">Higurashi Minigames DX (2026)</a>, de <b>Billy</b>, que, por sua vez, é uma atualização do <a href="https://sonozakifutagotachi.blogspot.com/2011/04/minigame-patch-release.html">patch em inglês</a> (2011) do grupo <b>Sonozaki Futago-tachi</b>, o primeiro a trazer esses minijogos para o Ocidente.</p>
 
 <p>Minijogos originais: BT / 07th Expansion. <i>Higurashi no Naku Koro ni</i> © 07th Expansion.</p>
 <br/>

@@ -1,17 +1,17 @@
-Tradução de Higurashi Minigames DX, feito por Billy, que por sua vez é uma atualização do port de Sonozaki Futagotachi.
-O patch inclui o Digest Edition (modo história).
+<p>Tradução de Higurashi Minigames DX, feito por Billy, que por sua vez é uma atualização do port de Sonozaki Futagotachi.<br/>
+<p>O patch inclui o Digest Edition (modo história).</p>
 
-Instalação
+<h2>Instalação</h2>
 
-Você vai precisar de uma cópia japonesa de Higurashi Himatsubushi.
-Execute o instalador e siga as instruções para aplicar o patch.
+<p>Você vai precisar de uma cópia japonesa de Higurashi Himatsubushi.<br/>
+Execute o instalador e siga as instruções para aplicar o patch.</p>
 
-Como jogar
+<h2>Como jogar</h2>
 
-Para iniciar o patch completo:
-Abra a pasta minigamepatch
-Clique duas vezes em Higurashi Minigames.exe
+<p><b>Para iniciar o patch completo:</b><br/>
+Abra a pasta minigamepatch<br/>
+Clique duas vezes em Higurashi Minigames.exe</p>
 
-Para iniciar o modo história:
-Abra a pasta minigame_digest
-Clique duas vezes em Higurashi Minigames DE.exe
+<p>Para iniciar o modo história:</b><br/>
+Abra a pasta minigame_digest<br/>
+Clique duas vezes em Higurashi Minigames DE.exe</p>

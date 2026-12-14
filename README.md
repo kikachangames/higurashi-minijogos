@@ -1,4 +1,5 @@
-<img alt="Higurashi Minijogos" src="https://github.com/user-attachments/assets/334ecb29-a168-429a-a893-8cc2f92e16d2" />
+<img alt="Higurashi Minijogos" src="https://github.com/user-attachments/assets/8c751e87-2d1b-4314-81fd-ae3f2ae4b32e" />
+
 
 <p>Tradução de Higurashi Minigames DX, feito por Billy, que por sua vez é uma atualização do port de Sonozaki Futagotachi.<br/>
 <p>O patch inclui o Digest Edition (modo história).</p>

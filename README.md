@@ -1,3 +1,4 @@
+<img src="https://img.shields.io/badge/Minijogos-e91e63" alt="Minijogos"> <img src="https://img.shields.io/badge/Comédia-87CEEB" alt="Comédia"> <img src="https://img.shields.io/badge/dōjin-9c27b0" alt="dōjin">
 <img alt="Higurashi Minijogos" src="https://github.com/user-attachments/assets/8c751e87-2d1b-4314-81fd-ae3f2ae4b32e" />
 
 

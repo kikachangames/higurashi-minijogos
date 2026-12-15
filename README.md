@@ -43,7 +43,7 @@
 
 <h2>Download</h2>
 
-<p>Você vai precisar de uma cópia do lançamento japonês original de <i>Higurashi no Naku Koro ni Himatsubushi-hen</i> (2004). A versão <i>Hou</i>, vendida na Steam, não funciona.</p>
+<p>Você vai precisar de uma cópia do lançamento japonês original de <i>Higurashi no Naku Koro ni Himatsubushi-hen</i> (2004).<br/>A versão <i>Hou</i>, da Steam, não funciona.</p>
 <br/>
 
 

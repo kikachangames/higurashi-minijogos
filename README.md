@@ -7,6 +7,19 @@
 <br/>
 
 
+<h2>Progresso</h2>
+<pre>
+Tradução:  [▓▓▓▓▓▓▓▓▓▓] 100%
+Edição:    [▓▓▓▓▓▓▓▓▓▓] 100%
+Revisão:   [▓▓▓▓▓▓▓▓▓▓] 100%
+</pre>
+<br/>
+
+<h3>Lançamento</h3>
+<p>☀️25/12/2026</p>
+<br/>
+
+
 
 <h2>Equipe</h2>
 

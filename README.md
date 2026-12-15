@@ -34,11 +34,11 @@
 
 <h2>Agradecimentos</h2>
 
-<a href="https://07th-expansion.net/" target="_blank">07th Expansion</a>
-<a href="https://github.com/bTuberBilly/higurashi-minigames-dx" target="_blank">Billy</a>
-<a href="https://github.com/Galladite27/ONScripter-en" target="_blank">Galladite27/ONScripter-EN</a>
-<a href="https://sonozakifutagotachi.blogspot.com/2011/04/minigame-patch-release.html" target="_blank">Sonozaki Futago-tachi</a>
-
+<a href="https://07th-expansion.net/" target="_blank">07th Expansion</a><br/>
+<a href="https://github.com/bTuberBilly/higurashi-minigames-dx" target="_blank">Billy</a><br/>
+<a href="https://github.com/Galladite27/ONScripter-en" target="_blank">Galladite27/ONScripter-EN</a><br/>
+<a href="https://sonozakifutagotachi.blogspot.com/2011/04/minigame-patch-release.html" target="_blank">Sonozaki Futago-tachi</a><br/>
+<br/>
 
 
 <h2>Download</h2>

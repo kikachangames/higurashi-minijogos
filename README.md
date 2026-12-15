@@ -38,27 +38,7 @@ Clique duas vezes em <code>Higurashi Minigames DE.exe</code></p>
 </div>
 <div style="display:inline-block;">
 <p><b>Manolo-chan</b></p>
-<p>Líder de projeto, tradução e edição de imagens.</p>
-</div>
-<br/>
-
-<div>
-<div style="display:inline-block;vertical-align:top;">
-<img src="https://kikachangames.github.io/air/hin.png" width="160">
-</div>
-<div style="display:inline-block;">
-<p><b>Hinrong</b></p>
-<p>Ferramentas e suporte técnico.</p>
-</div>
-<br/>
-
-<div>
-<div style="display:inline-block;vertical-align:top;">
-<img src="https://kikachangames.github.io/projetos/img/ashuramage.png" width="160">
-</div>
-<div style="display:inline-block;">
-<p><b>AshuraMage</b></p>
-<p>Edição de vídeo.</p>
+<p>Tradução e edição de imagens.</p>
 </div>
 <br/>
 
@@ -68,7 +48,7 @@ Clique duas vezes em <code>Higurashi Minigames DE.exe</code></p>
 </div>
 <div style="display:inline-block;">
 <p><b>0Mateus</b></p>
-<p>Revisão e controle de qualidade.</p>
+<p>Revisão e edição de imagens.</p>
 </div>
 <br/>
 <br/>

@@ -43,8 +43,7 @@
 
 <h2>Download</h2>
 
-<p>Você vai precisar de uma cópia do lançamento japonês original de <i>Higurashi no Naku Koro ni Himatsubushi-hen</i> (2004). A versão <i>Hou</i>, vendida na Steam, não funciona.<br/>
-Execute o instalador e siga as instruções para aplicar o patch.</p>
+<p>Você vai precisar de uma cópia do lançamento japonês original de <i>Higurashi no Naku Koro ni Himatsubushi-hen</i> (2004). A versão <i>Hou</i>, vendida na Steam, não funciona.</p>
 <br/>
 
 

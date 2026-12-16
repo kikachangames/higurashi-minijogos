@@ -28,6 +28,7 @@ Revisão:   [▓▓▓▓▓▓▓▓▓▓] 100%
 <img alt="7" src="https://github.com/user-attachments/assets/656142f0-c1b3-4138-abe2-b177d98532ac" />
 <img alt="8" src="https://github.com/user-attachments/assets/c508ab10-8c3f-42ce-8333-8f1ef472d834" />
 <img alt="9" src="https://github.com/user-attachments/assets/bdb8f396-ecf6-42b1-a2a8-8c6d5edcb6b7" />
+<br/>
 
 
 <h2>Equipe</h2>

@@ -18,6 +18,16 @@ Revisão:   [▓▓▓▓▓▓▓▓▓▓] 100%
 <p>☀️ 25/12/2026</p>
 <br/>
 
+<img alt="0" src="https://github.com/user-attachments/assets/7a41c8cc-6c72-462b-b5ab-51e1d2c4969b" />
+<img alt="1" src="https://github.com/user-attachments/assets/f3d4e63f-5f01-4f56-afd7-7103e0773c6e" />
+<img alt="2" src="https://github.com/user-attachments/assets/fdb75f95-f62d-4616-bac9-3f530588a083" />
+<img alt="3" src="https://github.com/user-attachments/assets/870a5048-59fa-44f1-8a2b-297c9fdea700" />
+<img alt="4" src="https://github.com/user-attachments/assets/84f8ee00-7bc1-4db5-a23d-cf40da8a061a" />
+<img alt="5" src="https://github.com/user-attachments/assets/4db24552-8fad-46b7-8c99-0b1a0fbd3493" />
+<img alt="6" src="https://github.com/user-attachments/assets/d3c31eb8-e489-49fc-b6f9-ef92f6b13d64" />
+<img alt="7" src="https://github.com/user-attachments/assets/656142f0-c1b3-4138-abe2-b177d98532ac" />
+<img alt="8" src="https://github.com/user-attachments/assets/c508ab10-8c3f-42ce-8333-8f1ef472d834" />
+<img alt="9" src="https://github.com/user-attachments/assets/bdb8f396-ecf6-42b1-a2a8-8c6d5edcb6b7" />
 
 
 <h2>Equipe</h2>

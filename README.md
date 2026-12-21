@@ -45,7 +45,7 @@ Revisão.<br/>
 Edição de imagens.</p>
 <br clear="left"/>
 <br/>
-
+<br/>
 
 
 <h2>Agradecimentos</h2>
@@ -55,14 +55,14 @@ Edição de imagens.</p>
 <a href="https://github.com/Galladite27/ONScripter-en" target="_blank">Galladite27/ONScripter-EN</a><br/>
 <a href="https://sonozakifutagotachi.blogspot.com/2011/04/minigame-patch-release.html" target="_blank">Sonozaki Futago-tachi</a><br/>
 <br/>
-
+<br/>
 
 <h2>Download</h2>
 
 <p>Você vai precisar de uma cópia do lançamento japonês original de <i>Higurashi no Naku Koro ni Himatsubushi-hen</i> (2004). A versão <i>Hou</i>, da Steam, não funciona.</p>
 <img width="530" height="136" alt="download_bt_minijogos" src="https://github.com/user-attachments/assets/ddc2a9ad-7dcf-4257-95bd-d46005c4dc27" />
 <br/>
-
+<br/>
 
 
 

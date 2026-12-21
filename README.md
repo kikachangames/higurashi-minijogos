@@ -36,11 +36,13 @@ Revisão:   [▓▓▓▓▓▓▓▓▓▓] 100%
 <h2>Equipe</h2>
 <p><img src="https://kikachangames.github.io/air/manolo.png" width="160" align="left" hspace="10">
 <b>Manolo-chan</b><br/>
-Tradução e edição de imagens.</p>
+Tradução.<br/>
+Edição de imagens.</p>
 <br clear="left"/>
 <p><img src="https://kikachangames.github.io/higanbana2/0mateus.png" width="160" align="left" hspace="10">
-<b>0Mateus</b><br/>
-Revisão e edição de imagens.</p>
+<b>0Mateus</b><br/><br/>
+Revisão.<br/>
+Edição de imagens.</p>
 <br clear="left"/>
 <br/>
 
@@ -64,5 +66,5 @@ Revisão e edição de imagens.</p>
 
 
 <hr>
-<p><small>Última atualização: 15/12/2026.</small></p>
+<p><small>Última atualização: 21/12/2026.</small></p>
 <p><small>Kikachan Games (Desde 2024) <a href="https://kikachangames.github.io/projetos/">Projetos</a> - <a href="https://twitter.com/kikachangames/" target="_blank">X</a> - <a href="https://discord.gg/jsm8yKtu2E" target="_blank">Discord</a> - <a href="https://kikachan-games.itch.io/" target="_blank">Itch</a></small></p>

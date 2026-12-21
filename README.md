@@ -60,6 +60,7 @@ Edição de imagens.</p>
 <h2>Download</h2>
 
 <p>Você vai precisar de uma cópia do lançamento japonês original de <i>Higurashi no Naku Koro ni Himatsubushi-hen</i> (2004). A versão <i>Hou</i>, da Steam, não funciona.</p>
+<img width="530" height="136" alt="download_bt_minijogos" src="https://github.com/user-attachments/assets/ddc2a9ad-7dcf-4257-95bd-d46005c4dc27" />
 <br/>
 
 

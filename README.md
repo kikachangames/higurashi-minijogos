@@ -60,12 +60,12 @@ Edição de imagens.</p>
 <h2>Download</h2>
 
 <p>Para aplicar o patch, você vai precisar de uma cópia do lançamento japonês original de <i>Higurashi no Naku Koro ni Himatsubushi-hen</i> (2004). A versão <i>Hou</i>, da Steam, não funciona.</p>
-<img width="530" height="136" alt="download_bt_minijogos" src="https://github.com/user-attachments/assets/ddc2a9ad-7dcf-4257-95bd-d46005c4dc27"/>
+<a href="https://github.com/kikachangames/higurashi-minijogos/releases/download/v.1.0/Higurashi-Minijogos-Patch-PT-BR-1.0.exe"><img width="530" height="136" alt="download_bt_minijogos" src="https://github.com/user-attachments/assets/ddc2a9ad-7dcf-4257-95bd-d46005c4dc27"/></a>
 <br/>
 <br/>
 
 
 
 <hr>
-<p><small>Última atualização: 21/12/2026.<br/>
+<p><small>Última atualização: 24/12/2026.<br/>
 Kikachan Games (Desde 2024) - <a href="https://kikachangames.github.io/projetos/">Projetos</a> - <a href="https://twitter.com/kikachangames/" target="_blank">X</a> - <a href="https://discord.gg/jsm8yKtu2E" target="_blank">Discord</a> - <a href="https://kikachan-games.itch.io/" target="_blank">Itch</a></small></p>

@@ -34,12 +34,12 @@ Revisão:   [▓▓▓▓▓▓▓▓▓▓] 100%
 
 
 <h2>Equipe</h2>
-<p><img src="https://kikachangames.github.io/air/manolo.png" width="160" align="left" hspace="10">
+<p><img src="https://kikachangames.github.io/air/manolo.png" align="left" hspace="10">
 <b>Manolo-chan</b><br/><br/>
 Tradução.<br/>
 Edição de imagens.</p>
 <br clear="left"/>
-<p><img src="https://kikachangames.github.io/higanbana2/0mateus.png" width="160" align="left" hspace="10">
+<p><img src="https://kikachangames.github.io/higanbana2/0mateus.png" align="left" hspace="10">
 <b>0Mateus</b><br/><br/>
 Revisão.<br/>
 Edição de imagens.</p>
@@ -60,7 +60,7 @@ Edição de imagens.</p>
 <h2>Download</h2>
 
 <p>Para aplicar o patch, você vai precisar de uma cópia do lançamento japonês original de <i>Higurashi no Naku Koro ni Himatsubushi-hen</i> (2004). A versão <i>Hou</i>, da Steam, não funciona.</p>
-<a href="https://github.com/kikachangames/higurashi-minijogos/releases/download/v.1.0/Higurashi-Minijogos-Patch-PT-BR-1.0.exe"><img width="530" height="136" alt="download_bt_minijogos" src="https://github.com/user-attachments/assets/ddc2a9ad-7dcf-4257-95bd-d46005c4dc27"/></a>
+<a href="https://github.com/kikachangames/higurashi-minijogos/releases/download/v.1.0/Higurashi-Minijogos-Patch-PT-BR-1.0.exe"><img alt="download_bt_minijogos" src="https://github.com/user-attachments/assets/ddc2a9ad-7dcf-4257-95bd-d46005c4dc27"/></a>
 <br/>
 <br/>
 

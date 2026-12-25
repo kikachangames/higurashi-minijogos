@@ -34,12 +34,12 @@ Revisão:   [▓▓▓▓▓▓▓▓▓▓] 100%
 
 
 <h2>Equipe</h2>
-<p><img src="https://kikachangames.github.io/air/manolo.png" align="left" hspace="10">
+<p><img src="https://kikachangames.github.io/air/manolo.png" width="160" align="left" hspace="10">
 <b>Manolo-chan</b><br/><br/>
 Tradução.<br/>
 Edição de imagens.</p>
 <br clear="left"/>
-<p><img src="https://kikachangames.github.io/higanbana2/0mateus.png" align="left" hspace="10">
+<p><img src="https://kikachangames.github.io/higanbana2/0mateus.png" width="160" align="left" hspace="10">
 <b>0Mateus</b><br/><br/>
 Revisão.<br/>
 Edição de imagens.</p>
